@@ -1,6 +1,6 @@
 # DeFi · Biblioteca de estudio
 
-Recursos en español sobre finanzas descentralizadas: lending, provisión de liquidez, stablecoins, ejecución y riesgos. El repositorio es temático: **no impone una ruta ni un orden obligatorio de estudio**.
+Recursos sobre finanzas descentralizadas: lending, provisión de liquidez, stablecoins, ejecución y riesgos. El repositorio es temático: **no impone una ruta ni un orden obligatorio de estudio**.
 
 ## Índice
 
